@@ -16,6 +16,7 @@ import { ContactModule } from './modules/contact/contact.module';
 import { TeamModule } from './modules/team/team.module';
 import { AlliesModule } from './modules/allies/allies.module';
 import { NewsModule } from './modules/news/news.module';
+import { StoryInteractionsModule } from './modules/story-interactions/story-interactions.module';
 
 @Module({
   imports: [
@@ -40,6 +41,7 @@ import { NewsModule } from './modules/news/news.module';
     AuthModule,
     UsersModule,
     StoriesModule,
+    StoryInteractionsModule,
     ResourcesModule,
     SupportModule,
     TeamModule,
